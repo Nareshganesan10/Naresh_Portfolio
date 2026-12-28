@@ -44,14 +44,4 @@ export const projects: Project[] = [
       'Containerized workflows and automated deployments through Jenkins CI/CD.',
     ],
   },
-  {
-    id: 'stoqo', name: 'STOQO', type: 'PERSONAL PROJECT', status: 'IN DEVELOPMENT',
-    description: 'A B2B inventory management product with a B2C marketplace direction.',
-    stack: ['Django REST Framework', 'Python', 'PostgreSQL', 'React Native', 'Expo'],
-    details: [
-      'Product concept: connect inventory workflows with a customer-facing marketplace.',
-      'Backend and frontend are separate applications.',
-      'This is a personal project; it is currently in development.',
-    ],
-  },
 ];
