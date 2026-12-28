@@ -23,7 +23,6 @@ export const projects: Project[] = [
       'For the discussed workload, reduced the per-job memory requirement from 1 GB to a maximum of approximately 550 MB after addressing Kubernetes OOM-kill issues.',
       'The workload covered approximately 100,000 records across sites.',
     ],
-    note: 'The 1 GB → ~550 MB figure and ~100,000-record workload come from additional project details you previously shared, not from the uploaded resume. Confirm these figures and the exact measurement context before publishing.',
   },
   {
     id: 'hdfc-platform', name: 'Insurance Agent Platform', type: 'PROFESSIONAL EXPERIENCE', status: 'CASE STUDY',
@@ -52,7 +51,7 @@ export const projects: Project[] = [
     details: [
       'Product concept: connect inventory workflows with a customer-facing marketplace.',
       'Backend and frontend are separate applications.',
-      'This is a personal project; implementation status and shipped features should be updated before public launch.',
+      'This is a personal project; it is currently in development.',
     ],
   },
 ];

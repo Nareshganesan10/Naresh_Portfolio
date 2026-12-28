@@ -5,8 +5,8 @@ export const profile = {
   location: 'Whitefield, Bengaluru, India',
   email: 'vairavanareshganesan@gmail.com',
   phone: '+91 6382938651',
-  experience: '5+ years',
-  summary: 'Senior Software Engineer with 5+ years of experience building production backend APIs and cloud-native services using Python, Flask, AWS, PostgreSQL, Kubernetes, Redis and Kafka. Focused on scalable APIs, distributed systems and backend performance.',
+  experience: '6+ years',
+  summary: 'Senior Software Engineer with 6+ years of experience building production backend APIs and cloud-native services using Python, Flask, AWS, PostgreSQL, Kubernetes, Redis and Kafka. Focused on scalable APIs, distributed systems and backend performance.',
   github: 'https://github.com/Nareshganesan10',
   linkedin: '',
 };
